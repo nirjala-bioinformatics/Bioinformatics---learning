@@ -27,7 +27,7 @@ To identify and functionally annotate genetic variants in TNBC tumour WES data a
 5. **BAM Processing:** SAMtools
 6. **Duplicate Marking:** Picard
 7. **Base Quality Score Recalibration:** GATK BQSR
-8. **Somatic Variant Calling:** GATK Mutect2
+8. **Tumour-only Variant Calling:** GATK Mutect2
 9. **Contamination Estimation:** GetPileupSummaries and CalculateContamination
 10. **Variant Filtering:** FilterMutectCalls
 11. **Functional Annotation:** Ensembl VEP
@@ -97,7 +97,6 @@ CIViC contains gene-level evidence related to KMT2C loss and treatment response 
 
 IGV was used to inspect read-level support for the selected candidate variants.
 
-## IGV Visualization
 
 ### BRIP1
 
@@ -122,11 +121,16 @@ IGV was used to inspect read-level support for the selected candidate variants.
 
 ## Limitations
 
-- This analysis was performed using tumour-only sequencing data; matched normal data was not available for the analysis.
+- This analysis was performed using tumour-only sequencing data; A matched normal sample was not included in the current analysis. A corresponding normal run was not identified among the 43 runs listed under SRP676624.
 - Somatic and germline variants cannot be reliably distinguished without matched normal data.
 - Predicted HIGH-impact variants require further clinical and biological interpretation.
 - IGV read-level support alone does not establish clinical pathogenicity.
 
+
 ## Conclusion
 
-The TNBC WES analysis successfully processed sequencing reads, achieved a high mapping rate, and identified 983 PASS variant records. Functional annotation identified 18 HIGH-impact records across 17 genes. BRIP1 and KMT2C were selected.
+The tumour-only TNBC WES analysis identified 983 PASS variant records using GATK Mutect2. Ensembl VEP annotation identified 18 HIGH-impact consequence records across 17 unique genes.
+
+BRIP1 and KMT2C were selected as candidate variants for further investigation based on their predicted functional consequences and read-level support in IGV. 
+
+Since matched normal data was not included in the analysis, somatic origin could not be independently established through tumour-normal comparison. Further validation and biological interpretation are required.
