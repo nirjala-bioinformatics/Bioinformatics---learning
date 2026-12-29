@@ -34,3 +34,28 @@ Early Neoplasia (EN) vs Normal breast tissue
 
 ## Author
 Nirjala Kumari
+## Analysis Visualizations
+
+### 1. Expression Boxplot
+![Expression Boxplot](Expression_Boxplot.png)
+
+### 2. PCA Plot
+![PCA Plot](PCA_plot.png)
+
+### 3. Sample Distance Heatmap
+![Sample Distance Heatmap](sample_distance_heatmap.png)
+
+### 4. Volcano Plot
+![Volcano Plot](Volcano_EN_vs_Normal.png)
+
+### 5. MA Plot
+![MA Plot](MA_EN_vs_Normal.png)
+
+### 6. GO Biological Process
+![GO BP](GO_BP_Exploratory_Barplot.png)
+
+### 7. GO Molecular Function
+![GO MF](GO_MF_Barplot.png)
+
+### 8. GO Cellular Component
+![GO CC](GO_CC_Barplot.png)
