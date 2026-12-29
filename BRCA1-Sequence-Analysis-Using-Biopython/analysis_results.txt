@@ -1,0 +1,13 @@
+BRCA1 PARTIAL CDS ANALYSIS
+=========================
+
+Sequence ID: MG969402.1
+Description: MG969402.1 Homo sapiens BRCA1 gene, exon 11 and partial cds
+Sequence length: 272 bp
+
+A count: 97
+T count: 64
+G count: 69
+C count: 42
+Ambiguous bases: 0
+GC Content: 40.81%
